@@ -1,0 +1,25 @@
+i{
+    width: 30px;
+    height: 30px;
+    border: 2px solid rgb(248, 245, 245);
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    cursor: pointer;
+    
+}
+.active{
+    border: 2px solid white !important;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+    background-color: rgb(238, 245, 243) !important;
+}.line{
+    height: 2px;
+}input:focus{
+    box-shadow: none !important;
+}
